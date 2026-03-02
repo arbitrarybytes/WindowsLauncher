@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon />
+    <StartupObject>TaskbarGrouper.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- System.Drawing is needed for Icon extraction if we expand later, 
+         but for now we stick to standard WPF libraries. 
+         Newtonsoft is not strictly needed if we use System.Text.Json -->
+  </ItemGroup>
+
+</Project>
